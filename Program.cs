@@ -10,6 +10,8 @@ namespace Rock__paper__scissor
     {
         static void Main(string[] args)
         {
+            string result = "You Win!"
+            Console.WriteLine(result);
         }
     }
 }
